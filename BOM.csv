@@ -1,0 +1,5 @@
+"Reference","Qty","Value","DNP","Footprint","Datasheet"
+"C1","1","220n","","Capacitor_SMD:C_0603_1608Metric",""
+"D1","1","LED","","LED_SMD:LED_0805_2012Metric",""
+"R1","1","47","","Resistor_SMD:R_0603_1608Metric",""
+"U1","1","NT3H2111W0FHKH","","NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm","https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf"
